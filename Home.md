@@ -20,7 +20,7 @@ Le nom **LYSA** est l'acronyme de **Link Your Sensors Anywhere**. C'est un des p
 > **LYSA** est entièrement *Open Source*.               
 > Me contacter : eih3.prog@outlook.fr
 
-### Des solutions existantes
+## Des solutions existantes
 
 Il existe de multiples entreprises qui travaillent sur la gestion des objets connectés. Je vais vous citer quelques solutions existantes : 
 
@@ -28,7 +28,7 @@ Une des plus connue est <a href="http://www.sigfox.com/fr" target="_blank">Sigfo
 
 *GOOGLE*, *Intel* et *CISCO* sont engagées dans l'Internet des Objets. Par contre, la encore, ces solutions sont moins adaptés pour les personnes qui veulent connecter leurs objets pour un faible coût d'installation.
 
-### Technologies utilisées
+## Technologies utilisées
 
 - Raspberry Pi
 - Python
@@ -40,9 +40,9 @@ Une des plus connue est <a href="http://www.sigfox.com/fr" target="_blank">Sigfo
 
 Cette solution est installée sur un *Raspberry Pi 3*. L'utilisation d'un système d'exploitation *Linux* permet de garantir rapidité et sécurité, ce qui n'est pas négligeable. En effet, **LYSA** fonctionne à l'aide de scripts *Python* et d'un modem *GSM*, la rapidité d'execution et de traitement est donc primordiale.
 
-### Fonctionnements
+## Fonctionnements
 
-## Serveur
+### Serveur
 
-## Client
+### Client
 
