@@ -23,7 +23,7 @@ Le nom **LYSA** est l'acronyme de **Link Your Sensors Anywhere**. C'est un des p
 ### Des solutions existantes
 
 Il existe de multiples entreprises qui travaillent sur la gestion des objets connectés. Je vais vous citer quelques solutions existantes :
-- <a href="http://www.sigfox.com/fr" target="_blank">Sigfox</a>
+Une des plus connue est <a href="http://www.sigfox.com/fr" target="_blank">Sigfox</a>. Cette solution est adapté pour les professionnels et les entreprises car le coût d'un module *Sigfox* s'élève à près de 80€. En revanche, pour la plupart des bricoleurs, cette solution est assez onéreuse.
 
 ### Technologies utilisées
 
