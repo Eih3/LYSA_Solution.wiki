@@ -22,6 +22,9 @@ Le nom **LYSA** est l'acronyme de **Link Your Sensors Anywhere**. C'est un des p
 
 ### Des solutions existantes
 
+Il existe de multiples entreprises qui travaillent sur la gestion des objets connectés. Je vais vous citer quelques solutions existantes :
+- test
+
 ### Technologies utilisées
 
 - Raspberry Pi
