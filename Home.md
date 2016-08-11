@@ -26,7 +26,7 @@ Il existe de multiples entreprises qui travaillent sur la gestion des objets con
 
 Une des plus connue est <a href="http://www.sigfox.com/fr" target="_blank">Sigfox</a>. Cette solution est adapté pour les professionnels et les entreprises car le coût d'un module *Sigfox* s'élève à près de 80€. En revanche, pour la plupart des bricoleurs, cette solution est assez onéreuse.
 
-Deux grandes entreprises mondiales, *Intel* et *CISCO* sont engagées dans l'Internet des Objets.
+*GOOGLE*, *Intel* et *CISCO* sont engagées dans l'Internet des Objets. Par contre, la encore, ces solutions sont moins adaptés pour les personnes qui veulent connecter leurs objets pour un faible coût d'installation.
 
 ### Technologies utilisées
 
