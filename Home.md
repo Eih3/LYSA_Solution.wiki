@@ -42,7 +42,7 @@ Cette solution est installée sur un *Raspberry Pi 3*. L'utilisation d'un systè
 
 ## Fonctionnements
 
-La solution **LYSA** fonctionne sur le principe de *Serveur / Client*. 
+La solution **LYSA** fonctionne sur le principe de *Serveur / Clients*. 
 
 ### Serveur
 
