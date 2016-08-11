@@ -1,6 +1,6 @@
 # LYSA Solution
 
-<a href="https://twitter.com/Eih3Prog" target="_blank"><img src="https://img.shields.io/twitter/follow/shields_io.svg?style=social&label=Follow"></a>&nbsp;&nbsp;[![license](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)]()&nbsp;&nbsp;<img src="https://img.shields.io/badge/statut-%20in%20progress-brightgreen.svg"/>&nbsp;&nbsp;<a href="https://github.com/Eih3/LYSA_Project/blob/master/README_eng.md"><img src="https://img.shields.io/badge/version-English-orange.svg"></a>&nbsp;&nbsp;<a href="https://github.com/Eih3/LYSA_Solution/wiki"><img src="https://img.shields.io/badge/Documentation-Wiki-yellow.svg"></a>
+<a href="https://twitter.com/Eih3Prog" target="_blank"><img src="https://img.shields.io/twitter/follow/shields_io.svg?style=social&label=Follow"></a>&nbsp;&nbsp;[![license](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)]()&nbsp;&nbsp;<img src="https://img.shields.io/badge/statut-%20in%20progress-brightgreen.svg"/>&nbsp;&nbsp;<a href="https://github.com/Eih3/LYSA_Project/blob/master/README_eng.md"><img src="https://img.shields.io/badge/version-English-orange.svg"></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/author-Eih3-green.svg"></a>
 
 ## SOMMAIRE
 
