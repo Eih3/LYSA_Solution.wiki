@@ -1,6 +1,6 @@
 # LYSA Solution
 
-<a href="https://twitter.com/Eih3Prog" target="_blank"><img src="https://img.shields.io/twitter/follow/shields_io.svg?style=social&label=Follow"></a>&nbsp;&nbsp;[![license](https://img.shields.io/github/license/mashape/apistatus.svg?maxAge=2592000)]()&nbsp;&nbsp;<img src="https://img.shields.io/badge/statut-%20in%20progress-brightgreen.svg"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/author-Eih3-orange.svg"></a>
+<a href="https://twitter.com/Eih3Prog" target="_blank"><img src="https://img.shields.io/twitter/follow/shields_io.svg?style=social&label=Follow"></a>&nbsp;&nbsp;[![Licence GPL](http://img.shields.io/badge/license-GPL-yellow.svg)](http://www.gnu.org/licenses/quick-guide-gplv3.fr.html)&nbsp;&nbsp;<img src="https://img.shields.io/badge/statut-%20in%20progress-brightgreen.svg"/>&nbsp;&nbsp;<img src="https://img.shields.io/badge/author-Eih3-orange.svg"></a>
 
 ## SOMMAIRE
 
