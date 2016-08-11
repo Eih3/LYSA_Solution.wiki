@@ -50,3 +50,4 @@ La solution **LYSA** fonctionne sur le principe de *Serveur / Clients*.
 
 ### Client
 
+<img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/client.png" width="900" />
