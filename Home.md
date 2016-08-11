@@ -27,7 +27,7 @@ Le nom **LYSA** est l'acronyme de **Link Your Sensors Anywhere**. C'est un des p
 - Raspberry Pi
 - Python
 - SQLAlchemy ORM
-- FLASK
+- FLASK Web Framework
 - GSM
 
 <!-- TODO img bandeau techno -->
