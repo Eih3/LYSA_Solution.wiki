@@ -44,10 +44,11 @@ Cette solution est installée sur un *Raspberry Pi 3*. L'utilisation d'un systè
 
 La solution **LYSA** fonctionne sur le principe de *Serveur / Clients*. 
 
+### Client
+
+<img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/client.png" width="700" />
+
 ### Serveur
 
 <img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/server.png" width="700" />
 
-### Client
-
-<img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/client.png" width="700" />
