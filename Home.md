@@ -46,9 +46,13 @@ La solution **LYSA** fonctionne sur le principe de *Serveur / Clients*.
 
 ### Client
 
+Dans l'exemple ci-dessous, le microcontrôleur est un *Arduino*. Le rôle du client est en fait de récolter les données des capteurs, de traiter ces informations et de les envoyées au *Serveur* par le biais du module *GSM*.
+
 <img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/client.png" width="700" />
 
 ### Serveur
+
+Le *Raspberry Pi 3* héberge le 
 
 <img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/server.png" width="700" />
 
