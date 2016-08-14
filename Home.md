@@ -52,7 +52,7 @@ Dans l'exemple ci-dessous, le microcontrôleur est un *Arduino*. Le rôle du *cl
 
 ### Serveur
 
-Le *Raspberry Pi 3* héberge le 
+<!-- Le *Raspberry Pi 3* héberge le -->
 
 <img src="https://github.com/Eih3/LYSA_Solution/blob/master/img/server.png" width="700" />
 
