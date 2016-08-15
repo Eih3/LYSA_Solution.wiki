@@ -8,6 +8,7 @@
 - [Des solutions existantes](#des-solutions-existantes)
 - [Technologies utilisées](#technologies-utilisées)
 - [Fonctionnements](#fonctionnements)
+   - [Client](#client)
 
 ## Introduction
 
