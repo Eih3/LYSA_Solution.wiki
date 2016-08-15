@@ -5,7 +5,7 @@
 ## SOMMAIRE
 
 - [Introduction](#introduction)
-- [Des solutions existantes](#des-solutions-existantes)
+- [Les solutions existantes](#les-solutions-existantes)
 - [Technologies utilisées](#technologies-utilisées)
 - [Fonctionnements](#fonctionnements)
    - [Client](#client)
@@ -22,7 +22,7 @@ Le nom **LYSA** est l'acronyme de **Link Your Sensors Anywhere**. C'est un des p
 > **LYSA** est entièrement *Open Source*.               
 > Me contacter : eih3.prog@outlook.fr
 
-## Des solutions existantes
+## Les solutions existantes
 
 Il existe de multiples entreprises qui travaillent sur la gestion des objets connectés. Je vais vous citer quelques solutions existantes : 
 
