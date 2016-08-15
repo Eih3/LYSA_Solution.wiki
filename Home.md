@@ -9,6 +9,7 @@
 - [Technologies utilisées](#technologies-utilisées)
 - [Fonctionnements](#fonctionnements)
    - [Client](#client)
+   - [Serveur](#serveur)
 
 ## Introduction
 
